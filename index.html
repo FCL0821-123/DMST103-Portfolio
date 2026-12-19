@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FangCheng Liu | Digital Media Portfolio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f5;color:#211f1d;font:16px Arial,sans-serif}button,a{font:inherit;color:inherit;cursor:pointer;background:none;border:0;text-decoration:none;padding:0}button:focus-visible,a:focus-visible{outline:3px solid #d57939;outline-offset:3px}
+.shell{width:min(91%,1420px,149svh);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center}
+header,footer,.bar{display:flex;justify-content:space-between;align-items:center}
+header{padding:clamp(22px,4vh,52px) 0}h1{font:300 clamp(25px,3.35vw,55px)/1.1 'Segoe UI Light','Helvetica Neue',Arial,sans-serif;letter-spacing:.065em;margin:0}
+header button{font-size:17px;border-bottom:1px solid;padding:4px 0}footer{padding:24px 0 28px;font-size:14px;color:#58554f;gap:12px}
+main{display:grid;grid-template-columns:1fr .93fr 1fr;grid-template-rows:1fr 1fr;gap:clamp(10px,1vw,16px);height:min(74svh,63vw);min-height:370px}
+.tile{position:relative;isolation:isolate;overflow:hidden;border-radius:22px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;background:#695348;color:white;font:normal clamp(24px,2.55vw,44px)/1.12 Georgia,serif;letter-spacing:-.035em;text-shadow:0 1px 12px #0004}
+.tile svg{width:clamp(28px,2.6vw,44px);height:auto;fill:none;stroke:currentColor;stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}
+.bg,.tile:before,.bg>*{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;pointer-events:none;border:0}
+.bg{z-index:-2;filter:blur(8px);transform:scale(1.11);transition:.45s}.tile:before{content:'';background:#120e0b42;z-index:-1;transition:.45s}
+@media(hover:hover){.tile:hover .bg{transform:scale(1.16);filter:blur(2px)}.tile:hover:before{background:#16121625}}
+#film{grid-column:2;grid-row:1/3;background:#343132}#film .bg{filter:blur(4px)}#film:hover .bg{filter:blur(1px)}
+#game{background:#80443e;text-shadow:none}#game:before{background:transparent}#game:hover:before{background:#0001}small{font:14px Arial;letter-spacing:.04em;color:#ffede4}
+#model{background:radial-gradient(ellipse at 47% 65%,#424938,#839084 54%,#b5bdaf)}#model .bg iframe{transform:scale(1.22)}#photos img{transition:opacity .6s}
+dialog{background:#faf9f5;border:none;width:100%;height:100dvh;max-width:none;max-height:none;padding:0;color:inherit}dialog[open]{display:flex;flex-direction:column}body:has(dialog[open]){overflow:hidden}.bar{padding:20px 4vw;gap:10px}.bar strong{font:24px Georgia}.bar button{font-size:16px;padding:9px 0;border-bottom:1px solid}
+#content{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px;padding:0 4vw 22px}
+#content>img,video,#content iframe{max-width:100%;width:100%;min-height:0;flex:1;object-fit:contain;border:none;border-radius:10px}video{background:black}
+nav{display:flex;align-items:center;justify-content:center;gap:24px;font-size:16px}nav button,#content>a{padding:9px 0;border-bottom:1px solid}
+article{max-width:640px;width:100%;font:clamp(28px,4vw,56px) Georgia;line-height:1.2}article p{font:18px/1.65 Arial}article a{text-decoration:underline}
+@media(max-width:760px){.shell{width:92%;min-height:0}main{height:clamp(330px,75vw,530px);min-height:0;gap:8px}.tile{font-size:clamp(17px,3.2vw,24px);border-radius:15px;text-align:center;letter-spacing:-.03em;padding:4px}.tile svg{width:25px}small{font-size:12px;letter-spacing:0}footer{font-size:13px;line-height:1.5}footer span:last-child{text-align:right}}
+@media(max-width:560px){header{padding:28px 0}header button{font-size:15px}main{grid-template-columns:1fr .82fr;grid-template-rows:repeat(4,1fr);height:78svh;min-height:540px}#film{grid-row:1/5}.tile{font-size:clamp(19px,5vw,26px);gap:7px}footer{padding:16px 0}.bar strong{font-size:20px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+#content.reading{display:block;overflow:auto;padding:0 6vw;overscroll-behavior:contain}
+.reading article{max-width:740px;margin:auto;min-height:100%;display:flex;flex-direction:column;justify-content:center;padding:3vh 0 5vh}
+.reading h2{font:normal clamp(36px,5.3vw,72px)/1.05 Georgia,serif;letter-spacing:-.045em;margin:0 0 24px;color:#80443e}
+.reading p{font:clamp(16px,1.33vw,19px)/1.58 Arial,sans-serif;margin:0 0 .95em;color:#35312e}
+.actions{display:flex;gap:20px;align-items:center;font:16px Arial;margin-top:10px}
+.actions .proceed{background:#80443e;color:white;text-decoration:none;padding:14px 29px;border-radius:24px}
+.actions .proceed:hover{background:#5c302b}
+.bar{flex-shrink:0}
+@media(max-width:560px){.bar{padding:16px 6vw}.reading article{padding-top:12px}.reading h2{margin-bottom:18px}}
+</style>
+<div class="shell">
+<header><h1>FANGCHENG LIU</h1><button id="overall">Overall</button></header>
+<main>
+<button class="tile" id="photos"><span class="bg"><img src="t2.webp" alt=""><img alt="" style="opacity:0" src="t3.webp"></span><svg viewBox="0 0 32 32"><path d="M3 10Q3 8 5 8H10L12 5H20L22 8H27Q29 8 29 10V24Q29 26 27 26H5Q3 26 3 24Z"/><circle cx="16" cy="17" r="6"/><path d="M24 12h1"/></svg>Photography</button>
+<button class="tile" id="film"><span class="bg"><img src="still.jpg" alt=""></span><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="14"/><path d="M13 10L22 16L13 22Z"/></svg>Video</button>
+<button class="tile" id="design"><span class="bg"><img src="cover.webp" alt=""></span><svg viewBox="0 0 32 32"><rect x="3" y="3" width="26" height="26" rx="2"/><path d="M3 11H29M13 11V29"/></svg>Graphic Design</button>
+<button class="tile" id="game"><svg viewBox="0 0 32 32"><path d="M9 8H23Q27 8 28 14L30 23Q30 29 25 26L20 21H12L7 26Q2 29 2 23L4 14Q5 8 9 8Z"/><path d="M8 15H14M11 12V18M21 16H21.5M24 13H24.5"/></svg>Twine Game<small>Password 1234</small></button>
+<button class="tile" id="model"><span class="bg"></span><svg viewBox="0 0 32 32"><path d="M16 2L29 9V23L16 30L3 23V9ZM3 9L16 16L29 9M16 16V30"/></svg>Photogrammetry</button>
+</main>
+<footer><span>Digital Media Portfolio · Fall 2026</span><span>University of Rochester · DMST 103</span></footer>
+</div>
+<dialog aria-labelledby="sectionTitle"><div class="bar"><strong id="sectionTitle"></strong><button id="close">Back to home</button></div><div id="content"></div></dialog>
+<script>
+const $=q=>document.querySelector(q),modal=$('dialog'),box=$('#content'),slides=document.querySelectorAll('#photos img'),reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let current=2,front=0,index=0;
+if(!reduced)setInterval(()=>{
+ if(document.hidden||modal.open)return;
+ const next=(current+1)%8,img=slides[1-front];
+ img.src='t'+next+'.webp';
+ img.decode().then(()=>{slides[front].style.opacity=0;img.style.opacity=1;front=1-front;current=next}).catch(()=>{})
+},2200);
+const uid='ed679882adc542688302e7646a65cc33',embed='https://sketchfab.com/models/'+uid+'/embed?autostart=1&autospin=0.28&preload=1';
+function preview(){if(!reduced)$('#model span').innerHTML='<iframe tabindex="-1" aria-hidden="true" title="Rotating model" allow="autoplay" src="'+embed+'&ui_controls=0&ui_infos=0&ui_hint=0"></iframe>'}
+preview();
+function openView(name,html){$('.bar strong').textContent=name;box.className="";box.innerHTML=html;if(!modal.open)modal.showModal();box.scrollTop=0}
+$('#close').onclick=()=>modal.close();modal.onclose=()=>{box.replaceChildren();if(!$('#model iframe'))preview()};
+
+$('#film').onclick=()=>{
+ openView('Experimental Documentary','<video controls playsinline autoplay poster="still.jpg"></video><button id="standard" style="text-decoration:underline">Use lower bandwidth (720p)</button>');
+ const v=$('video'),btn=$('#standard'),ctrl=new AbortController();
+ const type='video/mp4; codecs="avc1.4d4033, mp4a.40.2"';
+ let url,done=false;
+ function clear(){ctrl.abort();if(url)URL.revokeObjectURL(url);done=true}
+ modal.addEventListener('close',()=>{v.pause();clear()},{once:true});
+ function fallback(){
+  if(done||!v.isConnected)return;
+  const time=v.currentTime||0;clear();v.onerror=null;btn.hidden=true;
+  v.src='film.mp4';v.currentTime=time;v.play().catch(()=>{});
+ }
+ btn.onclick=fallback;
+ if(!window.MediaSource||!MediaSource.isTypeSupported(type))return fallback();
+ const ms=new MediaSource();v.onerror=fallback;
+ ms.addEventListener('sourceopen',async()=>{
+ try{
+  const sb=ms.addSourceBuffer(type);ms.duration=169.48;
+  for(let i=0;i<33&&!done;i++){
+   const r=await fetch('part'+i+'.mp4',{signal:ctrl.signal});
+   if(!r.ok)throw Error();
+   const buf=await r.arrayBuffer();
+   await new Promise((resolve,reject)=>{
+    sb.onupdateend=resolve;sb.onerror=reject;sb.appendBuffer(buf);
+   });
+  }
+  if(!done)ms.endOfStream();
+ }catch{fallback()}
+ },{once:true});
+ v.src=url=URL.createObjectURL(ms)
+};
+$('#design').onclick=()=>openView('Graphic Design','<img alt="Capricorn by Jay Chou, album cover and layout" src="d0.webp"><a href="design.pdf" target="_blank" rel="noopener">View full PDF</a>');
+$('#model').onclick=()=>{$('#model span').replaceChildren();openView('Photogrammetry','<iframe title="Interactive 3D model" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen src="'+embed+'"></iframe><a target="_blank" rel="noopener" href="https://sketchfab.com/3d-models/model-2-final-'+uid+'">View on Sketchfab</a>')};
+const alts=['Sunlit clouds above a brick tower','A road at dusk through the windshield','Red sunset over the road','Clouds above a parking lot','Golden sky over the trees','Animated red sunset','Geese on the lawn','Changing light above the horizon'];
+function show(delta){index=(index+delta+8)%8;const img=$('#large');img.src='p'+index+(index<5?'.jpg':'.gif');img.alt=alts[index];$('output').textContent=(index+1)+' / 8'}
+$('#photos').onclick=()=>{index=current;openView('Photography','<img id="large"><nav><button id="prev">Previous</button><output aria-live="polite"></output><button id="next">Next</button></nav>');show(0);$('#prev').onclick=()=>show(-1);$('#next').onclick=()=>show(1);let start;$('#large').ontouchstart=e=>start=e.touches[0].clientX;$('#large').ontouchend=e=>{let dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>45)show(dx<0?1:-1)}};
+document.onkeydown=e=>{if($('#large')&&['ArrowLeft','ArrowRight'].includes(e.key))show(e.key==='ArrowLeft'?-1:1)};
+
+const stories={"overall":["FangCheng Liu","Overall","Looking back at the projects I created this semester, I realized that almost all of them are connected to my personal experiences, memories, and the way I see the world.\n\nSome of these projects capture moments that I found beautiful, while others bring back memories of my childhood or reflect on my growth throughout college. Although I explored different forms of digital media, I always found myself drawn to things that had personal meaning to me.\n\nThis portfolio is a collection of the things I love, the moments I remember, and the person I am becoming."],"photos":["Photography","Light","I think Rochester is a beautiful city. One of the biggest differences I noticed between Rochester and Shenzhen, where I grew up, is the sky.\n\nIn Shenzhen, I rarely saw sunsets with such vivid and intense colors. Even on sunny days, there was often a slight haze in the sky. Shenzhen has beautiful sunrises as well, but the colors tend to be softer and warmer. In Rochester, however, I have seen some of the most vibrant sunsets I have ever experienced.\n\nI love how sunlight can completely change the appearance of an ordinary street, a building, or even a parking lot. If you looked through my camera roll, you would probably find more pictures of the sky and scenery in Rochester than anything else.\n\nThat is why I chose light as my theme. The reason is actually quite simple. I genuinely love it."],"film":["Video","Awaken","<em>Awaken</em> is a personal reflection on my college journey so far.\n\nNow that I am a junior, I sometimes look back at the person I was when I first entered college. I was someone who had very little motivation to study and rarely thought seriously about my future. I was also much more reserved and often kept things to myself.\n\nOver the past two years, I have gradually become someone who wants to learn, improve, and take responsibility for his own future. I would not say that I have everything figured out yet, but I have a much better sense of direction than I did before.\n\nI have also become a more positive, outgoing, and optimistic person.\n\nTo me, awakening is a gradual process. It is the moment when I started caring about who I was becoming and realized that I could actually do something about it."],"design":["Graphic Design","Sunlight and Memories","For my graphic design project, I chose to redesign the album cover of <em>Capricorn</em> by Jay Chou. Once again, I found myself drawn to sunlight.\n\nIf I remember correctly, I took this photograph in Guangzhou around the middle of 2024, shortly before graduating from high school. I was on the metro, traveling from downtown Guangzhou toward Nansha, when I saw the sunset behind the city skyline and Canton Tower.\n\nI still remember how beautiful that moment was. I had always thought of Guangzhou as a busy and somewhat chaotic city, but for the first time, I found myself genuinely appreciating its beauty.\n\nThat trip was probably my last time leaving Guangzhou as a high school student. Since starting college, I have rarely had the opportunity to visit the city again.\n\nLooking at this photograph now reminds me of a very specific period of my life, when one chapter was ending and another was about to begin. That personal connection is what made me want to use it for this project."],"game":["Twine Game","Ping-Pong","When I started working on my Twine project, I suddenly remembered a story from middle school.\n\nAround that time, my family moved into a new home with a much larger table. My parents and I started playing ping-pong on it, and they were the ones who taught me how to play. It was the only sport I learned entirely from my parents without ever having a coach.\n\nEventually, I started playing with my classmates during almost every break at school.\n\nOne of my favorite memories happened during our final exams. It was a hot summer day, and after finishing our morning exams, my friends and I decided to play ping-pong during lunch, even though we still had another exam that afternoon.\n\nUnfortunately, our homeroom teacher caught us and gave us a pretty serious lecture.\n\nLooking back, I realize that he was actually a very caring and responsible teacher. He simply wanted us to spend a little more time reviewing before our next exam, even if it was just some last-minute cramming.\n\nI wanted to turn this small but memorable part of my childhood into an interactive story and give others the opportunity to experience it through their own choices."],"model":["Photogrammetry","A Familiar Object","Honestly, I did not have a particularly deep theme in mind for this project. It was simply my cigarette pack.\n\nWhat made this assignment memorable was the process of creating the model. Based on my previous experiences with 3D modeling, I was initially worried that I might struggle to produce a successful model again.\n\nTo my surprise, the final result turned out much better than I had expected. Seeing an ordinary object that I use in everyday life become a detailed, interactive 3D model was incredibly satisfying.\n\nI genuinely enjoyed experimenting with photogrammetry. It was probably one of the most surprisingly fun assignments I completed this semester, and I am glad I had the opportunity to explore this technology."]};
+for(const [id,[category,title,body]] of Object.entries(stories)){
+ const entry=$('#'+id),view=entry.onclick;
+ entry.onclick=()=>{
+  const action=id==='overall'?'':id==='game'?'<div class="actions"><a class="proceed" href="https://fliu31.itch.io/dmst-pon" target="_blank" rel="noopener">Continue</a><span>Password <b>1234</b></span></div>':'<div class="actions"><button class="proceed" id="proceed">Continue</button></div>';
+  openView(category,'<article><h2 tabindex="-1">'+title+'</h2><p>'+body.split('\n\n').join('</p><p>')+'</p>'+action+'</article>');
+  box.className='reading';box.scrollTop=0;
+  $('article h2').focus({preventScroll:true});
+  if(view)$('#proceed').onclick=()=>{view();$('#close').focus({preventScroll:true})};
+ };
+}
+</script></html>
